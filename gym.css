@@ -1,0 +1,307 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color:black ;
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: rgb(28, 27, 27);
+    height: 60px;
+    
+    align-items: center;
+}
+.header ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+.header button{
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+}
+.sec{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 20px;
+}
+.sec img{
+    width: 400px;
+    margin-top: 30px;
+    height: 350px;
+    border-radius: 15px;
+}
+.sec1 h1{
+    padding-top: 30px;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.sec2 button{
+    margin-top: 30px;
+    width: 120px;
+    height: 30px;
+    border: white 1px solid; 
+    background-color: white;
+    border-radius: 7px;
+    color: black;
+}
+.sec2{
+    display: flex;
+    gap: 25px;
+}
+span{
+    color: #A0A0A0;
+}
+.all{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 50px;
+    margin-top: 30px;
+    margin-right: 50px;
+}
+.abdi img{
+    height: 400px;
+    width: 400px;
+    border-radius: 15px;
+    position: absolute;
+    }
+.hassan{
+    margin-left: 200px;
+    position: relative;
+    background-color: rgb(40, 39, 39);
+    width: 200px;
+    height: 210px;
+    padding-left: 30px;
+    padding-top: 20px;
+    top: 200px;
+   border: none;
+   border-radius: 10px;
+   box-shadow: black 0px 1px 1px;
+}
+.hassan h2{
+    padding-bottom: 20px;
+    font-size:30px ;
+    font-weight: 100;
+   color: #A0A0A0;
+}
+.sec3 p{
+   padding-top: 30px;
+   padding-bottom: 20px;
+}
+.sec3 h1{
+    padding-top: 20px;
+}
+.sec4 p{
+padding: 0px;
+}
+.sec4{
+    display: flex;
+    gap: 10px;
+    padding-top: 30px;
+    align-items: center;
+}
+.sec4 i{
+    font-size: 30px;
+}
+.sec5{
+    display: flex;
+    gap: 70px;
+}
+.sec6{
+     display: flex;
+    gap: 70px;
+    padding-top: 30px;
+}
+.sec7{
+    margin-top: 200px;
+    background-color: rgb(15, 14, 14);
+    height: 500px;
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.coach img{
+    height: 300px;
+    width: 240px;
+    padding-top: 30px;
+    border-radius: 15px;
+}
+.coach h3{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 13px;
+    
+}
+.icones1 i{
+   gap: 15px;
+    padding-top: 10px;
+}
+
+.icones1{
+    display: flex;
+    gap: 15px;
+}
+.sec8{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.maxa{
+    text-align: center;
+    padding-top: 30px;
+}
+.sect1{
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.sect2{
+    background-color: rgb(33, 31, 31);
+    width:250px ;
+    height: 280px;
+    padding-top: 40px;
+    border: none;
+    
+    box-shadow: black 0px 1px 3px;
+    margin-bottom: 20px;
+    padding-left: 30px;
+}
+.sect2 h1{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 50px;
+}
+.sect2 button{
+    width: 220px;
+    height: 40px;
+    border: white 1px solid;
+    background-color: black;
+    border-radius: 8px;
+    color: white;
+    margin-top: 25px;
+}
+.sect2 p{
+    padding-top: 8px;
+}
+.sect3{
+     background-color: rgb(255, 255, 255);
+    width:250px ;
+    height: 280px;
+    padding-top: 40px;
+    border: none;
+    
+    box-shadow: rgb(255, 255, 255) 0px 1px 3px;
+    margin-bottom: 20px;
+    padding-left: 30px;
+    color: black;
+}
+.sect3 button{
+    width: 220px;
+    height: 40px;
+    border: rgb(0, 0, 0) 1px solid;
+    background-color: rgb(255, 255, 255);
+    border-radius: 8px;
+    color: rgb(0, 0, 0);
+    margin-top: 25px;
+}
+.sect3 h1{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 50px;
+}
+.sect3 p{
+    padding-top: 8px;
+}
+.footar{
+    display: flex ;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #121111;
+    height: 100px;
+    align-items: center;
+}
+.footar ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+.header i{
+    display: none;
+}
+@media(max-width:720px){
+    .header ul{
+        display: none;
+
+    }
+    .header button{
+    display: none;}
+
+    .header i{
+        display: block;
+        font-size: 30px;
+    }
+    .sec{
+        flex-direction: column;
+        margin-left: 40px;
+    }
+    .sec img{
+        width: 300px;
+        height: 300px;
+    }
+    .all{
+        flex-direction: column;
+        margin-left: 40px;
+    }
+    .all img{
+        width: 300px;
+        height: 300px;
+    }
+    .hassan{
+        width: 170px;
+        height: 180px;
+        margin-left: 150px;
+        top:140px ;
+    }
+    .sec3{
+        padding-top: 130px;
+    }
+    .sec8{
+        flex-direction: column;
+        margin-left: 20px;
+    }
+    .sec7{
+        height: 1800px;
+    }
+    .sec7 h1{
+        font-size: 30px;
+    }
+    .sect1{
+        flex-direction: column;
+    }
+    .maxa p{
+        font-size: 15px;
+    }
+    .footar{
+        flex-direction: column;
+        height: 400px;
+        padding-top: 10px;
+    }
+    .footar ul{
+        flex-direction: column;
+        padding: 0px;
+    }
+}
